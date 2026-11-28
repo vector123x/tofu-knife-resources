@@ -16,6 +16,6 @@ The privacy policy and store links open in your browser or store app. Those serv
 
 ## Retention, deletion, and security
 
-Use **Settings → Clear local activity** to delete local puzzle activity, including progress, favorites, and history. To erase remaining preferences, use your device's clear-storage control where available or uninstall the app. Manage any system backup or transferred copy through your device and backup provider.
+Use **Settings → Clear favorites and play history** to delete local puzzle activity, including progress, favorites, and history. To erase remaining preferences, use your device's clear-storage control where available or uninstall the app. Manage any system backup or transferred copy through your device and backup provider.
 
 The device's app storage controls protect local records. The policy is served over HTTPS. We retain feedback email while it is needed to respond, follow up, or meet applicable legal obligations. To ask about access to or deletion of feedback you sent, email vector123studio@outlook.com.
