@@ -38,7 +38,7 @@ We may update this Privacy Policy from time to time to reflect changes in the Ap
 
 Contact Us
 
-If you have any questions, requests, or suggestions regarding this Privacy Policy or our privacy practices, please contact us by email: tofuknifedev@outlook.com.
+If you have any questions, requests, or suggestions regarding this Privacy Policy or our privacy practices, please contact us by email: vector123studio@outlook.com.
 
 Children's Privacy
 
@@ -48,5 +48,5 @@ Version Information
 
 Published: August 10, 2026
 Effective: November 1, 2026
-Updated: November 1, 2026
+Updated: November 28, 2026
 Shenzhen Vector 123 Technology Company Limited
