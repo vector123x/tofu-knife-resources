@@ -22,7 +22,7 @@ ColorMirth offers an optional one-time purchase to unlock the paid theme albums.
 
 ColorMirth uses Google Play Billing to check whether the Google Play account on the device owns the unlock. The app uses the product identifier, purchase status and purchase token returned by Google Play to confirm the purchase, unlock the albums and restore access. For a completed purchase that needs confirmation, the app sends the purchase token back to Google Play. It does not send the token or purchase records to a ColorMirth server.
 
-The app stores the unlock status in its private storage so previously unlocked pictures can be colored offline. Clearing the app's data or uninstalling it removes that local status. It does not cancel or delete the purchase held by Google Play. To restore access, connect to the internet, use the Google Play account that made the purchase, and choose Restore purchases in Settings. For Google Play transaction records, use [Google Play order history](https://support.google.com/googleplay/answer/2850369).
+The app stores the unlock status in its private storage so previously unlocked pictures can be colored offline. Clearing the app's data or uninstalling it removes that local status. It does not cancel or delete the purchase held by Google Play. To restore access, connect to the internet, use the Google Play account that made the purchase, and open the purchase screen from Theme albums and choose **Restore purchase**. For Google Play transaction records, use [Google Play order history](https://support.google.com/googleplay/answer/2850369).
 
 ## External links and support
 
