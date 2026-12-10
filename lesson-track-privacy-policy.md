@@ -25,17 +25,13 @@ These records are not uploaded to our servers. You can edit or delete records in
 
 When you choose to export CSV data or share a ledger summary image, the App generates the file or image locally on your device and invokes the system share sheet so you can send or save it using the app you choose. We do not receive a copy of exported or shared files.
 
-### 1.3 Clipboard
-
-We access the system clipboard only when you explicitly tap a copy action (such as copying our support email address or a fallback link when no mail or browser app is available). We do not read the clipboard in the background.
-
-### 1.4 Support emails
+### 1.3 Support emails
 
 If you choose to contact us by email, your mail app sends your message and email address to our inbox hosted by our email service provider (`vector123studio@outlook.com`). We use this information only to respond to your inquiry or feedback.
 
-### 1.5 Information we do not process
+### 1.4 Information we do not process
 
-The App does **not** collect or request access to location, contacts, camera, microphone, photo library, advertising identifiers, account credentials, or payment information.
+The App does **not** collect or request access to clipboard data, location, contacts, camera, microphone, photo library, advertising identifiers, account credentials, or payment information.
 
 ## 2. Purposes and Methods
 
