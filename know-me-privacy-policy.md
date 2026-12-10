@@ -1,4 +1,4 @@
-# Know Me — Privacy Policy
+# KnowMyPick — Privacy Policy
 
 Effective Date: December 10, 2026
 Last Updated: December 10, 2026
@@ -6,7 +6,7 @@ Last Updated: December 10, 2026
 Operator: Shenzhen Vector 123 Technology Company Limited
 Contact Email: vector123studio@outlook.com
 
-Shenzhen Vector 123 Technology Company Limited (“we,” “us,” or “our”) respects your privacy. This Privacy Policy applies to the mobile application “Know Me” (你有多懂我, Android package `com.vector123.knowme`) distributed through Google Play (the “App”). It explains how the App processes and protects information on your device.
+Shenzhen Vector 123 Technology Company Limited (“we,” “us,” or “our”) respects your privacy. This Privacy Policy applies to the mobile application “KnowMyPick” (你有多懂我, Android package `com.vector123.knowmypick`) distributed through Google Play (the “App”). It explains how the App processes and protects information on your device.
 
 The App has no user accounts, no operator-hosted servers, and no advertising, analytics, or crash-reporting SDKs. All quiz sessions, scoring, and result poster rendering run locally on your device.
 
