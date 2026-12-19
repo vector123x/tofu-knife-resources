@@ -1,14 +1,20 @@
 # Deep Sea Simulator Privacy Policy
 
-Effective November 28, 2026
+Effective December 19, 2026
 
 Shenzhen Vector 123 Technology Company Limited operates Deep Sea Simulator (深海生物模拟器). This policy applies to the Android app distributed through Google Play. The app does not require an account. Its catalog, exploration and audio work offline. The app includes no advertising, analytics or remote crash-reporting SDK.
 
 ## What the app stores on your device
 
-The app saves your favorite species, current dive depth, language choice and sound preferences so it can restore those settings. It uses search text to filter the bundled catalog during your session and does not keep search history. The app does not send these details to the operator. Android may back up or restore app settings according to your device and account settings.
+The app saves your favorite species, current dive depth, quiz and expedition progress, badges, language choice and sound preferences so it can restore those settings. It uses search text to filter the bundled catalog during your session and does not keep search history. The app does not send these details to the operator. Android may back up or restore app settings according to your device and account settings.
 
 When you save or share a species poster, the app creates it on your device from catalog artwork and text. It uses a temporary copy for export and attempts to remove that copy when the export finishes. A saved poster stays in your device’s media library until you remove it. If you share a poster, Android passes the file to the app you choose, which handles it under its own privacy policy.
+
+## Optional in-app purchase
+
+In versions that offer Full Expedition, the app uses Google Play Billing to display the price, check whether you own the paid chapters, and handle purchases and restores. Google Play processes your account, payment and order information under the [Google Privacy Policy](https://policies.google.com/privacy). The app receives the product ID, purchase status and a purchase token. It uses these details to verify access and acknowledge completed purchases through Google Play. It does not receive your card number or payment password.
+
+The app stores your access status on the device and checks it again with Google Play when you open or return to the app. It does not send purchase tokens to our own servers. Clearing app storage removes the local access status. You can restore access through the original Google Play account. Restoring a purchase does not restore your expedition progress.
 
 ## Links and feedback
 
