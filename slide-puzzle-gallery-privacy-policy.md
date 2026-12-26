@@ -1,8 +1,8 @@
-# Slide Puzzle Gallery Privacy Policy
+# TileFrame Privacy Policy
 
-Effective November 22, 2026
+Effective December 26, 2026
 
-Shenzhen Vector 123 Technology Company Limited operates Slide Puzzle Gallery, displayed on your device as Puzzle Gallery. This policy applies to the Android app distributed through Google Play. The app works offline and does not require an account. You can contact us at [vector123studio@outlook.com](mailto:vector123studio@outlook.com).
+Shenzhen Vector 123 Technology Company Limited operates TileFrame (滑块拼图馆 in Chinese). This policy applies to the Android app distributed through Google Play. The app works offline and does not require an account. You can contact us at [vector123studio@outlook.com](mailto:vector123studio@outlook.com).
 
 ## Data the app handles
 
